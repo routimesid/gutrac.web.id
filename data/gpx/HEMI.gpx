@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="gps-tracker" xmlns="http://www.topografix.com/GPX/1/1">
+  <trk>
+    <name>HEMI</name>
+    <trkseg>
+      <trkpt lat="-7.197231" lon="109.166242">
+        <ele>1216</ele>
+        <time>2026-11-07T23:30:07.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.197245" lon="109.166248">
+        <ele>1216</ele>
+        <time>2026-11-07T23:30:13.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.197246" lon="109.16626">
+        <ele>1215</ele>
+        <time>2026-11-07T23:30:15.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.19725" lon="109.166272">
+        <ele>1215</ele>
+        <time>2026-11-07T23:30:28.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.197286" lon="109.166261">
+        <ele>1214</ele>
+        <time>2026-11-07T23:31:08.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.19733" lon="109.165948">
+        <ele>1217</ele>
+        <time>2026-11-07T23:37:43.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.197356" lon="109.166191">
+        <ele>1215</ele>
+        <time>2026-11-07T23:37:49.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.197236" lon="109.166238">
+        <ele>1215</ele>
+        <time>2026-11-07T23:38:22.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.198295" lon="109.167193">
+        <ele>0</ele>
+        <time>2026-11-07T23:46:44.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.196692" lon="109.165609">
+        <ele>1204</ele>
+        <time>2026-11-07T23:54:22.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.196692" lon="109.165609">
+        <ele>1220</ele>
+        <time>2026-11-07T23:54:24.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.196692" lon="109.165609">
+        <ele>1220</ele>
+        <time>2026-11-07T23:54:26.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.194906" lon="109.169107">
+        <ele>0</ele>
+        <time>2026-11-08T00:05:29.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.19505" lon="109.168915">
+        <ele>0</ele>
+        <time>2026-11-08T00:13:06.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.197426" lon="109.165529">
+        <ele>1213</ele>
+        <time>2026-11-08T00:29:05.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.195222" lon="109.165142">
+        <ele>0</ele>
+        <time>2026-11-08T01:25:02.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.196218" lon="109.165401">
+        <ele>1221</ele>
+        <time>2026-11-08T01:27:50.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.206713" lon="109.166536">
+        <ele>-1</ele>
+        <time>2026-11-08T01:50:23.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.196311" lon="109.165901">
+        <ele>1207</ele>
+        <time>2026-11-08T01:55:26.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.196432" lon="109.165476">
+        <ele>1207</ele>
+        <time>2026-11-08T01:55:28.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.197134" lon="109.165624">
+        <ele>0</ele>
+        <time>2026-11-08T02:39:45.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.192725" lon="109.165145">
+        <ele>1233</ele>
+        <time>2026-11-08T03:42:40.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.192885" lon="109.165578">
+        <ele>1210</ele>
+        <time>2026-11-08T03:46:56.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.196201" lon="109.165483">
+        <ele>0</ele>
+        <time>2026-11-08T03:58:36.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.197316" lon="109.166159">
+        <ele>1234</ele>
+        <time>2026-11-08T04:06:05.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.197245" lon="109.16632">
+        <ele>1215</ele>
+        <time>2026-11-08T04:28:36.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.197316" lon="109.166178">
+        <ele>1218</ele>
+        <time>2026-11-08T04:36:17.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.197217" lon="109.166274">
+        <ele>1215</ele>
+        <time>2026-11-08T04:40:51.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.197221" lon="109.166283">
+        <ele>1215</ele>
+        <time>2026-11-08T04:40:54.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.197308" lon="109.166186">
+        <ele>1218</ele>
+        <time>2026-11-08T04:49:01.000Z</time>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>

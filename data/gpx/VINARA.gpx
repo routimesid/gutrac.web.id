@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="gps-tracker" xmlns="http://www.topografix.com/GPX/1/1">
+  <trk>
+    <name>VINARA</name>
+    <trkseg>
+      <trkpt lat="-7.197604" lon="109.165484">
+        <ele>1207</ele>
+        <time>2026-11-07T18:23:58.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.196047" lon="109.164959">
+        <ele>1206</ele>
+        <time>2026-11-07T19:00:40.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.195411" lon="109.167794">
+        <ele>0</ele>
+        <time>2026-11-07T19:46:15.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.190537" lon="109.167312">
+        <ele>1344</ele>
+        <time>2026-11-07T19:48:53.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.195236" lon="109.165937">
+        <ele>1218</ele>
+        <time>2026-11-07T20:02:36.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.196049" lon="109.166529">
+        <ele>1209</ele>
+        <time>2026-11-07T20:02:50.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.193661" lon="109.164717">
+        <ele>1214</ele>
+        <time>2026-11-07T20:56:27.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.195397" lon="109.165456">
+        <ele>0</ele>
+        <time>2026-11-07T20:59:19.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.196417" lon="109.165539">
+        <ele>1206</ele>
+        <time>2026-11-07T21:02:31.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.19732" lon="109.166138">
+        <ele>1234</ele>
+        <time>2026-11-07T21:09:22.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.196899" lon="109.164943">
+        <ele>1217</ele>
+        <time>2026-11-07T22:59:06.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.195068" lon="109.168793">
+        <ele>1280</ele>
+        <time>2026-11-07T23:09:29.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.196991" lon="109.167161">
+        <ele>0</ele>
+        <time>2026-11-07T23:15:26.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.192643" lon="109.166952">
+        <ele>1344</ele>
+        <time>2026-11-07T23:18:42.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.191092" lon="109.166689">
+        <ele>1315</ele>
+        <time>2026-11-07T23:22:26.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.18949" lon="109.167324">
+        <ele>1337</ele>
+        <time>2026-11-07T23:23:58.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.195731" lon="109.164494">
+        <ele>1205</ele>
+        <time>2026-11-07T23:29:41.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.195973" lon="109.165152">
+        <ele>1224</ele>
+        <time>2026-11-07T23:29:56.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.196364" lon="109.165939">
+        <ele>1226</ele>
+        <time>2026-11-07T23:33:36.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.189582" lon="109.167621">
+        <ele>1326</ele>
+        <time>2026-11-08T00:22:27.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.195174" lon="109.16524">
+        <ele>1206</ele>
+        <time>2026-11-08T00:28:05.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.197215" lon="109.165866">
+        <ele>1218</ele>
+        <time>2026-11-08T00:35:58.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.196789" lon="109.165182">
+        <ele>0</ele>
+        <time>2026-11-08T01:06:27.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.195679" lon="109.167473">
+        <ele>1234</ele>
+        <time>2026-11-08T01:11:59.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.193958" lon="109.167723">
+        <ele>1352</ele>
+        <time>2026-11-08T01:23:56.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.18933" lon="109.167051">
+        <ele>1320</ele>
+        <time>2026-11-08T01:33:01.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.193471" lon="109.164873">
+        <ele>0</ele>
+        <time>2026-11-08T01:38:11.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.194159" lon="109.165487">
+        <ele>1181</ele>
+        <time>2026-11-08T01:43:13.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.196423" lon="109.165205">
+        <ele>1212</ele>
+        <time>2026-11-08T01:48:47.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.19791" lon="109.167101">
+        <ele>1239</ele>
+        <time>2026-11-08T01:59:33.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.183629" lon="109.161006">
+        <ele>0</ele>
+        <time>2026-11-08T03:02:30.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.156149" lon="109.169015">
+        <ele>0</ele>
+        <time>2026-11-08T03:07:41.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.191151" lon="109.161903">
+        <ele>0</ele>
+        <time>2026-11-08T03:13:44.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.196428" lon="109.165355">
+        <ele>0</ele>
+        <time>2026-11-08T03:17:50.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.195664" lon="109.166165">
+        <ele>-1</ele>
+        <time>2026-11-08T03:20:52.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.19598" lon="109.16633">
+        <ele>1207</ele>
+        <time>2026-11-08T03:21:13.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.199133" lon="109.16331">
+        <ele>1223</ele>
+        <time>2026-11-08T04:06:00.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.196416" lon="109.166811">
+        <ele>1227</ele>
+        <time>2026-11-08T04:10:51.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.196546" lon="109.165156">
+        <ele>1221</ele>
+        <time>2026-11-08T04:25:02.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.194509" lon="109.168755">
+        <ele>1216</ele>
+        <time>2026-11-08T04:25:17.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.161969" lon="109.172198">
+        <ele>1141</ele>
+        <time>2026-11-08T04:42:09.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.18952" lon="109.160888">
+        <ele>1115</ele>
+        <time>2026-11-08T04:44:47.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.194067" lon="109.164068">
+        <ele>1194</ele>
+        <time>2026-11-08T04:47:23.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.194695" lon="109.1646">
+        <ele>1196</ele>
+        <time>2026-11-08T04:50:38.000Z</time>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <!-- Mountain Peaks Crest (Transparent Background) -->
+  <polygon points="50,15 85,75 15,75" stroke="#F59E0B" stroke-width="4" stroke-linejoin="round" fill="none" opacity="0.9"/>
+  <polygon points="50,28 72,72 28,72" fill="#F59E0B" opacity="0.2"/>
+  <path d="M35 55 L50 32 L65 55 L57 55 L50 44 L43 55 Z" fill="#FCD34D"/>
+  <path d="M25 75 L38 52 L48 66 L42 66 L38 60 L32 70 Z" fill="#F59E0B"/>
+  <circle cx="50" cy="50" r="44" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="6 3"/>
+  <text x="50" y="88" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-weight="900" font-size="10" letter-spacing="2">TRAIL</text>
+</svg>

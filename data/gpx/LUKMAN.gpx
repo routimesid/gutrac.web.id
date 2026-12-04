@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="gps-tracker" xmlns="http://www.topografix.com/GPX/1/1">
+  <trk>
+    <name>LUKMAN</name>
+    <trkseg>
+      <trkpt lat="-7.197364" lon="109.165581">
+        <ele>1212</ele>
+        <time>2026-11-07T17:54:10.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.196134" lon="109.165474">
+        <ele>1204</ele>
+        <time>2026-11-07T17:59:32.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.195409" lon="109.164238">
+        <ele>-1</ele>
+        <time>2026-11-08T00:57:34.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.195946" lon="109.165078">
+        <ele>1205</ele>
+        <time>2026-11-08T00:58:05.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.196015" lon="109.16509">
+        <ele>1221</ele>
+        <time>2026-11-08T00:58:13.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.196015" lon="109.16509">
+        <ele>1221</ele>
+        <time>2026-11-08T00:58:16.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.192398" lon="109.164555">
+        <ele>1193</ele>
+        <time>2026-11-08T01:07:51.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.193936" lon="109.16454">
+        <ele>-1</ele>
+        <time>2026-11-08T01:18:01.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.199006" lon="109.165833">
+        <ele>0</ele>
+        <time>2026-11-08T01:46:38.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.196865" lon="109.167168">
+        <ele>1258</ele>
+        <time>2026-11-08T02:06:03.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.199576" lon="109.165105">
+        <ele>-1</ele>
+        <time>2026-11-08T02:36:26.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.206281" lon="109.166433">
+        <ele>0</ele>
+        <time>2026-11-08T02:37:51.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.198752" lon="109.169595">
+        <ele>1344</ele>
+        <time>2026-11-08T02:44:04.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.197383" lon="109.166051">
+        <ele>1234</ele>
+        <time>2026-11-08T03:00:23.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.197707" lon="109.164962">
+        <ele>1234</ele>
+        <time>2026-11-08T03:51:43.000Z</time>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 30" width="30" height="30" fill="currentColor">
+  <rect x="12.85" y="22.32" width="1.98" height="2" transform="translate(-12.44 16.62) rotate(-45)"/>
+  <rect x="15.96" y="19.22" width="1.98" height="2" transform="translate(-9.33 17.91) rotate(-45)"/>
+  <rect x="19.06" y="16.11" width="1.98" height="2" transform="translate(-6.23 19.19) rotate(-45)"/>
+  <rect x="22.18" y="12.99" width="1.98" height="2" transform="translate(-3.11 20.48) rotate(-45)"/>
+  <rect x="11.69" y="18.04" width="1.98" height="2" transform="translate(-9.75 14.54) rotate(-45)"/>
+  <rect x="14.79" y="14.93" width="1.98" height="2" transform="translate(-6.64 15.83) rotate(-45)"/>
+  <rect x="17.9" y="11.83" width="1.98" height="2" transform="translate(-3.54 17.11) rotate(-45)"/>
+  <path d="M18.35,5.77l-1.08,1.08c-1.23-.97-2.73-1.51-4.32-1.51s-3.2.56-4.45,1.6l-1.67-1.67-1.41,1.41,1.67,1.67c-1.04,1.25-1.6,2.8-1.6,4.45,0,.91.19,1.79.53,2.61l1.59-1.59c-.07-.33-.12-.68-.12-1.03,0-1.33.52-2.58,1.46-3.52l.48-.48c.94-.94,2.19-1.46,3.52-1.46,1.05,0,2.06.33,2.9.93l-7.43,7.43s0-.01-.01-.02l-1.43,1.43s0,.01.01.02l-1.2,1.2,1.41,1.41,2-2,8.67-8.67,1.88-1.88-1.41-1.41Z"/>
+</svg>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="gps-tracker" xmlns="http://www.topografix.com/GPX/1/1">
+  <trk>
+    <name>NISA</name>
+    <trkseg>
+      <trkpt lat="-7.197397" lon="109.165463">
+        <ele>1210</ele>
+        <time>2026-11-07T18:15:31.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.196636" lon="109.16523">
+        <ele>0</ele>
+        <time>2026-11-07T18:46:24.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.197021" lon="109.165781">
+        <ele>1211</ele>
+        <time>2026-11-07T19:09:19.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.197808" lon="109.166778">
+        <ele>0</ele>
+        <time>2026-11-07T19:21:16.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.193282" lon="109.165617">
+        <ele>1219</ele>
+        <time>2026-11-08T01:55:43.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.197289" lon="109.166237">
+        <ele>1216</ele>
+        <time>2026-11-08T02:12:59.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.193101" lon="109.163452">
+        <ele>1181</ele>
+        <time>2026-11-08T02:33:09.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.193053" lon="109.163414">
+        <ele>1179</ele>
+        <time>2026-11-08T02:46:36.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.197309" lon="109.166149">
+        <ele>1218</ele>
+        <time>2026-11-08T03:40:10.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.197327" lon="109.166175">
+        <ele>1218</ele>
+        <time>2026-11-08T03:54:17.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.192885" lon="109.163438">
+        <ele>1180</ele>
+        <time>2026-11-08T04:06:30.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.193073" lon="109.16343">
+        <ele>1181</ele>
+        <time>2026-11-08T04:20:28.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.19303" lon="109.163434">
+        <ele>1181</ele>
+        <time>2026-11-08T04:27:54.000Z</time>
+      </trkpt>
+      <trkpt lat="-7.193011" lon="109.163418">
+        <ele>1161</ele>
+        <time>2026-11-08T04:50:25.000Z</time>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>
